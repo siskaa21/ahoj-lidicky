@@ -1,0 +1,93 @@
+/* CSS Document */
+
+body {
+  background-color: #FF99CC;
+}
+
+H1
+{
+position:absolute;
+top: 10px;
+left: 200px;
+}
+H2
+{
+position:absolute;
+top: 75px;
+left: 625px;
+}
+img
+{
+height: 500px;
+width: 500px;
+position:absolute;
+top: 150px;
+left: 500px;
+}
+
+#s1
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 10px;
+left: 1350px;
+}
+#s2
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 170px;
+left: 1350px;
+}
+
+#s3
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 330px;
+left: 1350px;
+}
+#s7
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 500px;
+left: 1350px;
+}
+#s4
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 10px;
+left: 20px;
+
+}
+#s5
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 170px;
+left: 20px;
+}
+#s6
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 330px;
+left: 20px;
+}
+#s8
+{
+height: 150px;
+width: 150px;
+position:absolute;
+top: 500px;
+left: 20px;
+}

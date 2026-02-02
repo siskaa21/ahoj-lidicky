@@ -1,0 +1,36 @@
+/* CSS Document */
+body {
+  background-color: #FF99CC;
+  }
+h1
+{
+position:absolute;
+left: 950px;
+}
+#bum
+{
+height: 500px;
+width: 500px;
+position:absolute;
+top: 100px;
+left: 1px;
+}
+
+#noua
+{
+height: 960px;
+width: 1222px;
+position:absolute;
+top: 100px;
+left: 501px;
+}
+
+#bum4
+{
+height: 500px;
+width: 500px;
+position:absolute;
+top: 100px;
+left: 1501px;
+}
+
